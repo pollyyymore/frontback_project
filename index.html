@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главная - mainstream</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="container">
+          <div class="header__content">
+            <h1 class="header__title">Аркадий Пархоменко</h1>
+          </div>
+        </div>
+      </header>
+
+      <nav class="nav">
+        <div class="container">
+          <ul class="nav__list">
+            <li class="nav__item nav__item--active">
+              <a href="index.html" class="nav__link">Главная</a>
+            </li>
+            <li class="nav__item">
+              <a href="pages/projects.html" class="nav__link">Проекты</a>
+            </li>
+            <li class="nav__item">
+              <a href="pages/diary.html" class="nav__link">Дневник</a>
+            </li>
+            <li class="nav__item">
+              <a href="pages/contacts.html" class="nav__link">Контакты</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <main class="main">
+        <div class="container">
+          <section class="hero">
+            <div class="hero__content">
+              <div class="hero__image">
+                <img
+                  src="images/zvonok.jpg"
+                  alt="Фото лицо"
+                  class="hero__photo"
+                />
+              </div>
+              <div class="hero__info">
+                <h2 class="hero__greeting">Привет! Я студент</h2>
+                <p class="hero__description">
+                  Факультет ИТ, группа ЭФБО-14-24, <br />
+                  Увлекаюсь веб-разработкой
+                </p>
+                <button class="hero__button">Скачать резюме</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="skills">
+            <h2 class="section-title">Мои навыки</h2>
+            <div class="skills__grid">
+              <div class="skill">
+                <div class="skill__header">
+                  <span class="skill__name">HTML/CSS</span>
+                  <span class="skill__percent">90%</span>
+                </div>
+                <div class="skill__progress">
+                  <div class="skill__progress-bar" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__header">
+                  <span class="skill__name">JavaScript</span>
+                  <span class="skill__percent">80%</span>
+                </div>
+                <div class="skill__progress">
+                  <div class="skill__progress-bar" style="width: 80%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__header">
+                  <span class="skill__name">Bootstrap</span>
+                  <span class="skill__percent">85%</span>
+                </div>
+                <div class="skill__progress">
+                  <div class="skill__progress-bar" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__header">
+                  <span class="skill__name">React</span>
+                  <span class="skill__percent">60%</span>
+                </div>
+                <div class="skill__progress">
+                  <div class="skill__progress-bar" style="width: 60%"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="projects-preview">
+            <h2 class="section-title">Лучшие проекты</h2>
+            <div class="projects-preview__grid">
+              <article class="project-card">
+                <div class="project-card__image">
+                  <img src="images/project_1.jpg" alt="Первый проект" />
+                </div>
+                <div class="project-card__content">
+                  <h3 class="project-card__title">Онлайн казино</h3>
+                  <p class="project-card__description">
+                    Простое онлайн казино, запрет операций в банке гарантирован
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">115-ФЗ</span>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card">
+                <div class="project-card__image">
+                  <img src="images/xo.png" alt="Крестики-нолики" />
+                </div>
+                <div class="project-card__content">
+                  <h3 class="project-card__title">Крестики-нолики</h3>
+                  <p class="project-card__description">
+                    Простая реализация игры Крестики-нолики.
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag">C++</span>
+                    <span class="tag">Qt creator</span>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card">
+                <div class="project-card__image">
+                  <img src="images/project_3.png" alt="П3" />
+                </div>
+                <div class="project-card__content">
+                  <h3 class="project-card__title">Случайный проект</h3>
+                  <p class="project-card__description">
+                    Любой доступный прототип, не придумал
+                  </p>
+                  <div class="project-card__tags">
+                    <span class="tag">Любой текст</span>
+                    <span class="tag">Овца</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__content">
+            <p class="footer__copyright">&copy; 2024</p>
+            <div class="footer__links">
+              <a href="mailto:student@edu.ru" class="footer__link"
+                >student@edu.ru</a
+              >
+              <a href="https://github.com" class="footer__link">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
